@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "ru.riokartus.nighcurse.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"NighCurseMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
